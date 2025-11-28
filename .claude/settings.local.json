@@ -2,7 +2,15 @@
   "permissions": {
     "allow": [
       "Bash(for file in /root/git/claude-code-infrastructure-showcase/.claude/skills/frontend-dev-guidelines/resources/*.md)",
-      "Bash(done)"
+      "Bash(done)",
+      "Bash(chmod:*)",
+      "Bash(npm install:*)",
+      "Bash(./.claude/hooks/tsc-check.sh)",
+      "Bash(./.claude/hooks/trigger-build-resolver.sh)",
+      "Bash(./.claude/hooks/skill-activation-prompt.sh:*)",
+      "Bash(tree:*)",
+      "WebSearch",
+      "Bash(cat:*)"
     ],
     "deny": [],
     "ask": []

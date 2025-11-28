@@ -49,3 +49,6 @@ temp/
 # Prisma
 .env
 prisma/.env
+
+# Claude Code
+.claude/tsc-cache/

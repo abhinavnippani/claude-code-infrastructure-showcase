@@ -1,0 +1,21 @@
+# Ensure consistent line endings across all platforms
+* text=auto
+
+# Shell scripts should always use LF line endings
+*.sh text eol=lf
+
+# Ensure these files are recognized as text
+*.md text
+*.json text
+*.ts text
+*.tsx text
+*.js text
+*.jsx text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
